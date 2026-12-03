@@ -1,54 +1,46 @@
 {
-  "date": "2026-12-02",
-  "total": 31484.78,
+  "date": "2026-12-03",
+  "total": 30002.52,
   "positions": [
     {
       "ticker": "VGT",
       "name": "Vanguard World Fund - Vanguard Information Technology ETF",
-      "value": 20958.58,
+      "value": 20797.85,
       "quantity": 193.6485,
       "cost_basis": 19091.57,
-      "price": 108.23
+      "price": 107.4
     },
     {
       "ticker": "VOO",
       "name": "Vanguard Index Funds - Vanguard S&P 500 ETF",
-      "value": 5719.62,
+      "value": 5718.27,
       "quantity": 8.4195,
       "cost_basis": 5330.25,
-      "price": 679.33
+      "price": 679.17
     },
     {
       "ticker": "VHT",
       "name": "Vanguard World Fund - Vanguard Health Care ETF",
-      "value": 1660.92,
+      "value": 1689.02,
       "quantity": 4.9391,
       "cost_basis": 1554.41,
-      "price": 336.28
-    },
-    {
-      "ticker": "HSBC",
-      "name": "HSBC Holdings plc - ADR",
-      "value": 1333.12,
-      "quantity": 16,
-      "cost_basis": 1490.97,
-      "price": 83.32
+      "price": 341.97
     },
     {
       "ticker": "QQI",
       "name": "Invesco Exchange-Traded Fund Trust II - Invesco Nasdaq International Innovators 100 ETF",
-      "value": 1029.05,
+      "value": 1037.39,
       "quantity": 43,
       "cost_basis": 1090.29,
-      "price": 23.9314
+      "price": 24.1253
     },
     {
       "ticker": "NVDA",
       "name": "NVIDIA Corp",
-      "value": 782.1,
+      "value": 758.6,
       "quantity": 5,
       "cost_basis": 858.7,
-      "price": 156.419955
+      "price": 151.72
     },
     {
       "ticker": "VMFXX",
