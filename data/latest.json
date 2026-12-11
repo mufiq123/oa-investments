@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "total": 28957.5,
+  "total": 30707.5,
   "positions": [
     {
       "ticker": "VGT",
@@ -17,6 +17,14 @@
       "quantity": 8.4195,
       "cost_basis": 5330.25,
       "price": 646.73
+    },
+    {
+      "ticker": "VMFXX",
+      "name": "Vanguard Money Market Reserves - Federal Money Market Fd USD MNT",
+      "value": 1823.67,
+      "quantity": 1823.67,
+      "cost_basis": null,
+      "price": 1
     },
     {
       "ticker": "VHT",
@@ -49,14 +57,6 @@
       "quantity": 1,
       "cost_basis": 140.55,
       "price": 139.22
-    },
-    {
-      "ticker": "VMFXX",
-      "name": "Vanguard Money Market Reserves - Federal Money Market Fd USD MNT",
-      "value": 73.67,
-      "quantity": 73.67,
-      "cost_basis": null,
-      "price": 1
     }
   ]
 }
