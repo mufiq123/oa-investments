@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-11",
-  "total": 30707.5,
+  "date": "2026-12-12",
+  "total": 30885.01,
   "positions": [
     {
       "ticker": "VGT",
       "name": "Vanguard World Fund - Vanguard Information Technology ETF",
-      "value": 19525.58,
+      "value": 19680.5,
       "quantity": 193.6485,
       "cost_basis": 19091.57,
-      "price": 100.83
+      "price": 101.63
     },
     {
       "ticker": "VOO",
       "name": "Vanguard Index Funds - Vanguard S&P 500 ETF",
-      "value": 5445.14,
+      "value": 5459.46,
       "quantity": 8.4195,
       "cost_basis": 5330.25,
-      "price": 646.73
+      "price": 648.43
     },
     {
       "ticker": "VMFXX",
@@ -29,34 +29,34 @@
     {
       "ticker": "VHT",
       "name": "Vanguard World Fund - Vanguard Health Care ETF",
-      "value": 1647.19,
+      "value": 1646.1,
       "quantity": 4.9391,
       "cost_basis": 1554.41,
-      "price": 333.5
+      "price": 333.28
     },
     {
       "ticker": "BRK.B",
       "name": "Berkshire Hathaway Inc. - Ordinary Shares - Class B",
-      "value": 1127.1,
+      "value": 1121.44,
       "quantity": 2,
       "cost_basis": 1138.82,
-      "price": 563.55
+      "price": 560.72
     },
     {
       "ticker": "QQI",
       "name": "Invesco Exchange-Traded Fund Trust II - Invesco Nasdaq International Innovators 100 ETF",
-      "value": 999.6,
+      "value": 1009.08,
       "quantity": 43,
       "cost_basis": 1090.29,
-      "price": 23.2465
+      "price": 23.467
     },
     {
       "ticker": "SPCX",
       "name": "Space Exploration Technologies Corp. - Ordinary Shares - Class A",
-      "value": 139.22,
+      "value": 144.76,
       "quantity": 1,
       "cost_basis": 140.55,
-      "price": 139.22
+      "price": 144.76
     }
   ]
 }
