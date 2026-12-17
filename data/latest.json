@@ -1,22 +1,22 @@
 {
   "date": "2026-12-17",
-  "total": 31416.17,
+  "total": 35179.4,
   "positions": [
     {
       "ticker": "VGT",
       "name": "Vanguard World Fund - Vanguard Information Technology ETF",
-      "value": 19695.99,
-      "quantity": 193.6485,
+      "value": 21594.54,
+      "quantity": 201.6485,
       "cost_basis": 19091.57,
-      "price": 101.71
+      "price": 107.09
     },
     {
       "ticker": "VOO",
       "name": "Vanguard Index Funds - Vanguard S&P 500 ETF",
-      "value": 5387.05,
-      "quantity": 8.4195,
+      "value": 6225.82,
+      "quantity": 9.4195,
       "cost_basis": 5330.25,
-      "price": 639.83
+      "price": 660.95
     },
     {
       "ticker": "VMFXX",
@@ -29,34 +29,50 @@
     {
       "ticker": "VHT",
       "name": "Vanguard World Fund - Vanguard Health Care ETF",
-      "value": 1616.07,
+      "value": 1631.14,
       "quantity": 4.9391,
       "cost_basis": 1554.41,
-      "price": 327.2
+      "price": 330.25
     },
     {
       "ticker": "BRK.B",
       "name": "Berkshire Hathaway Inc. - Ordinary Shares - Class B",
-      "value": 1116.34,
+      "value": 1133.24,
       "quantity": 2,
       "cost_basis": 1138.82,
-      "price": 558.17
+      "price": 566.62
     },
     {
       "ticker": "QQI",
       "name": "Invesco Exchange-Traded Fund Trust II - Invesco Nasdaq International Innovators 100 ETF",
-      "value": 995.95,
+      "value": 1021,
       "quantity": 43,
       "cost_basis": 1090.29,
-      "price": 23.1616
+      "price": 23.7443
+    },
+    {
+      "ticker": "KOID",
+      "name": "KraneShares Trust - KraneShares Global Humanoid Robotics and Physical AI Index ETF",
+      "value": 590.41,
+      "quantity": 17,
+      "cost_basis": null,
+      "price": 34.73
+    },
+    {
+      "ticker": "ARKG",
+      "name": "ARK ETF Trust - ARK Genomic Revolution ETF",
+      "value": 373.28,
+      "quantity": 8,
+      "cost_basis": null,
+      "price": 46.66
     },
     {
       "ticker": "SPCX",
       "name": "Space Exploration Technologies Corp. - Ordinary Shares - Class A",
-      "value": 147.21,
+      "value": 152.41,
       "quantity": 1,
       "cost_basis": 140.55,
-      "price": 147.21
+      "price": 152.41
     }
   ]
 }
