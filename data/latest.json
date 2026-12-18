@@ -1,78 +1,78 @@
 {
   "date": "2026-12-18",
-  "total": 35179.4,
+  "total": 31437.34,
   "positions": [
     {
       "ticker": "VGT",
       "name": "Vanguard World Fund - Vanguard Information Technology ETF",
-      "value": 21594.54,
-      "quantity": 201.6485,
-      "cost_basis": 19091.57,
-      "price": 107.09
+      "value": 17738.45,
+      "quantity": 162.6485,
+      "cost_basis": 19929.93,
+      "price": 109.06
     },
     {
       "ticker": "VOO",
       "name": "Vanguard Index Funds - Vanguard S&P 500 ETF",
-      "value": 6225.82,
+      "value": 6317.66,
       "quantity": 9.4195,
-      "cost_basis": 5330.25,
-      "price": 660.95
+      "cost_basis": 5981.9,
+      "price": 670.7
     },
     {
       "ticker": "VMFXX",
       "name": "Vanguard Money Market Reserves - Federal Money Market Fd USD MNT",
-      "value": 2457.56,
-      "quantity": 2457.56,
+      "value": 2465.48,
+      "quantity": 2465.48,
       "cost_basis": null,
       "price": 1
     },
     {
       "ticker": "VHT",
       "name": "Vanguard World Fund - Vanguard Health Care ETF",
-      "value": 1631.14,
+      "value": 1632.22,
       "quantity": 4.9391,
       "cost_basis": 1554.41,
-      "price": 330.25
+      "price": 330.47
     },
     {
       "ticker": "BRK.B",
       "name": "Berkshire Hathaway Inc. - Ordinary Shares - Class B",
-      "value": 1133.24,
+      "value": 1152.34,
       "quantity": 2,
       "cost_basis": 1138.82,
-      "price": 566.62
+      "price": 576.17
     },
     {
       "ticker": "QQI",
       "name": "Invesco Exchange-Traded Fund Trust II - Invesco Nasdaq International Innovators 100 ETF",
-      "value": 1021,
+      "value": 1015.88,
       "quantity": 43,
       "cost_basis": 1090.29,
-      "price": 23.7443
+      "price": 23.625
     },
     {
       "ticker": "KOID",
       "name": "KraneShares Trust - KraneShares Global Humanoid Robotics and Physical AI Index ETF",
-      "value": 590.41,
+      "value": 586.67,
       "quantity": 17,
-      "cost_basis": null,
-      "price": 34.73
+      "cost_basis": 581,
+      "price": 34.51
     },
     {
       "ticker": "ARKG",
       "name": "ARK ETF Trust - ARK Genomic Revolution ETF",
-      "value": 373.28,
+      "value": 374.64,
       "quantity": 8,
-      "cost_basis": null,
-      "price": 46.66
+      "cost_basis": 366.88,
+      "price": 46.83
     },
     {
       "ticker": "SPCX",
       "name": "Space Exploration Technologies Corp. - Ordinary Shares - Class A",
-      "value": 152.41,
+      "value": 154,
       "quantity": 1,
       "cost_basis": 140.55,
-      "price": 152.41
+      "price": 154
     }
   ]
 }
