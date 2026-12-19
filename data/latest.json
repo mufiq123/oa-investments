@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-18",
-  "total": 31437.34,
+  "date": "2026-12-19",
+  "total": 29022.23,
   "positions": [
     {
       "ticker": "VGT",
       "name": "Vanguard World Fund - Vanguard Information Technology ETF",
-      "value": 17738.45,
-      "quantity": 162.6485,
-      "cost_basis": 19929.93,
+      "value": 17751.64,
+      "quantity": 162.7695,
+      "cost_basis": 15417.88,
       "price": 109.06
     },
     {
@@ -19,19 +19,11 @@
       "price": 670.7
     },
     {
-      "ticker": "VMFXX",
-      "name": "Vanguard Money Market Reserves - Federal Money Market Fd USD MNT",
-      "value": 2465.48,
-      "quantity": 2465.48,
-      "cost_basis": null,
-      "price": 1
-    },
-    {
       "ticker": "VHT",
       "name": "Vanguard World Fund - Vanguard Health Care ETF",
-      "value": 1632.22,
-      "quantity": 4.9391,
-      "cost_basis": 1554.41,
+      "value": 1641.81,
+      "quantity": 4.9681,
+      "cost_basis": 1563.81,
       "price": 330.47
     },
     {
@@ -73,6 +65,14 @@
       "quantity": 1,
       "cost_basis": 140.55,
       "price": 154
+    },
+    {
+      "ticker": "VMFXX",
+      "name": "Vanguard Money Market Reserves - Federal Money Market Fd USD MNT",
+      "value": 27.59,
+      "quantity": 27.59,
+      "cost_basis": null,
+      "price": 1
     }
   ]
 }
