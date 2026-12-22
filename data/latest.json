@@ -1,94 +1,94 @@
 {
   "date": "2026-12-22",
-  "total": 32341.86,
+  "total": 35927.89,
   "positions": [
     {
       "ticker": "VGT",
       "name": "Vanguard World Fund - Vanguard Information Technology ETF",
-      "value": 17818.38,
+      "value": 17437.5,
       "quantity": 162.7695,
       "cost_basis": 15417.88,
-      "price": 109.47
+      "price": 107.13
     },
     {
       "ticker": "VOO",
       "name": "Vanguard Index Funds - Vanguard S&P 500 ETF",
-      "value": 6334.61,
+      "value": 6310.5,
       "quantity": 9.4195,
       "cost_basis": 5981.9,
-      "price": 672.5
-    },
-    {
-      "ticker": "VHT",
-      "name": "Vanguard World Fund - Vanguard Health Care ETF",
-      "value": 2062.78,
-      "quantity": 6.2175,
-      "cost_basis": 1563.81,
-      "price": 331.77
-    },
-    {
-      "ticker": "ARKK",
-      "name": "ARK ETF Trust - ARK Innovation ETF",
-      "value": 1550,
-      "quantity": 20,
-      "cost_basis": null,
-      "price": 77.5
-    },
-    {
-      "ticker": "BRK.B",
-      "name": "Berkshire Hathaway Inc. - Ordinary Shares - Class B",
-      "value": 1155.48,
-      "quantity": 2,
-      "cost_basis": 1138.82,
-      "price": 577.74
-    },
-    {
-      "ticker": "ARKG",
-      "name": "ARK ETF Trust - ARK Genomic Revolution ETF",
-      "value": 1098.48,
-      "quantity": 23,
-      "cost_basis": 366.88,
-      "price": 47.76
-    },
-    {
-      "ticker": "MU",
-      "name": "Micron Technology Inc.",
-      "value": 800,
-      "quantity": 1,
-      "cost_basis": null,
-      "price": 800
-    },
-    {
-      "ticker": "ANT",
-      "name": "Anthropic PBC - Ordinary Shares - Class A",
-      "value": 742.5,
-      "quantity": 5,
-      "cost_basis": null,
-      "price": 148.5
-    },
-    {
-      "ticker": "KOID",
-      "name": "KraneShares Trust - KraneShares Global Humanoid Robotics and Physical AI Index ETF",
-      "value": 600.27,
-      "quantity": 17,
-      "cost_basis": 581,
-      "price": 35.31
-    },
-    {
-      "ticker": "SPCX",
-      "name": "Space Exploration Technologies Corp. - Ordinary Shares - Class A",
-      "value": 151.77,
-      "quantity": 1,
-      "cost_basis": 140.55,
-      "price": 151.77
+      "price": 669.94
     },
     {
       "ticker": "VMFXX",
       "name": "Vanguard Money Market Reserves - Federal Money Market Fd USD MNT",
-      "value": 27.59,
-      "quantity": 27.59,
+      "value": 4195.82,
+      "quantity": 4195.82,
       "cost_basis": null,
       "price": 1
+    },
+    {
+      "ticker": "VHT",
+      "name": "Vanguard World Fund - Vanguard Health Care ETF",
+      "value": 2064.27,
+      "quantity": 6.2175,
+      "cost_basis": 1977.6,
+      "price": 332.01
+    },
+    {
+      "ticker": "ARKK",
+      "name": "ARK ETF Trust - ARK Innovation ETF",
+      "value": 1514.2,
+      "quantity": 20,
+      "cost_basis": 1549.1,
+      "price": 75.71
+    },
+    {
+      "ticker": "BRK.B",
+      "name": "Berkshire Hathaway Inc. - Ordinary Shares - Class B",
+      "value": 1168.34,
+      "quantity": 2,
+      "cost_basis": 1138.82,
+      "price": 584.17
+    },
+    {
+      "ticker": "ARKG",
+      "name": "ARK ETF Trust - ARK Genomic Revolution ETF",
+      "value": 1048.8,
+      "quantity": 23,
+      "cost_basis": 1082.16,
+      "price": 45.6
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology Inc.",
+      "value": 773.92,
+      "quantity": 1,
+      "cost_basis": 795.64,
+      "price": 773.915
+    },
+    {
+      "ticker": "ANT",
+      "name": "Anthropic PBC - Ordinary Shares - Class A",
+      "value": 689.25,
+      "quantity": 5,
+      "cost_basis": 722,
+      "price": 137.85
+    },
+    {
+      "ticker": "KOID",
+      "name": "KraneShares Trust - KraneShares Global Humanoid Robotics and Physical AI Index ETF",
+      "value": 574.94,
+      "quantity": 17,
+      "cost_basis": 581,
+      "price": 33.82
+    },
+    {
+      "ticker": "SPCX",
+      "name": "Space Exploration Technologies Corp. - Ordinary Shares - Class A",
+      "value": 150.35,
+      "quantity": 1,
+      "cost_basis": 140.55,
+      "price": 150.35
     }
   ]
 }
