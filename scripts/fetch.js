@@ -121,7 +121,7 @@ const today = chicagoDate();
 
 writeFileSync(
   join(root, 'data', 'latest.json'),
-  JSON.stringify({ date: today, total, positions }, null, 2)
+  JSON.stringify({ date: today, updated_at: new Date().toISOString(), total, positions }, null, 2)
 );
 
 // ---- net deposits ledger ----
