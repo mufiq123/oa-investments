@@ -1,15 +1,15 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23T21:12:41.355Z",
-  "total": 33116.41,
+  "updated_at": "2026-12-23T22:46:17.521Z",
+  "total": 33119.48,
   "positions": [
     {
       "ticker": "VGT",
       "name": "Vanguard World Fund - Vanguard Information Technology ETF",
-      "value": 17637.7,
+      "value": 17639.33,
       "quantity": 162.7695,
       "cost_basis": 15417.88,
-      "price": 108.36
+      "price": 108.37
     },
     {
       "ticker": "VOO",
@@ -22,10 +22,10 @@
     {
       "ticker": "VHT",
       "name": "Vanguard World Fund - Vanguard Health Care ETF",
-      "value": 2078.14,
+      "value": 2077.7,
       "quantity": 6.2175,
       "cost_basis": 1977.6,
-      "price": 334.24
+      "price": 334.17
     },
     {
       "ticker": "ARKK",
@@ -38,10 +38,10 @@
     {
       "ticker": "BRK.B",
       "name": "Berkshire Hathaway Inc. - Ordinary Shares - Class B",
-      "value": 1170.66,
+      "value": 1170.84,
       "quantity": 2,
       "cost_basis": 1138.82,
-      "price": 585.33
+      "price": 585.42
     },
     {
       "ticker": "ARKG",
@@ -62,34 +62,34 @@
     {
       "ticker": "MU",
       "name": "Micron Technology Inc.",
-      "value": 769.88,
+      "value": 771.03,
       "quantity": 1,
       "cost_basis": 795.64,
-      "price": 769.88
+      "price": 771.03
     },
     {
       "ticker": "ANT",
       "name": "Anthropic PBC - Ordinary Shares - Class A",
-      "value": 764.45,
+      "value": 764.55,
       "quantity": 5,
       "cost_basis": 722,
-      "price": 152.89
+      "price": 152.91
     },
     {
       "ticker": "KOID",
       "name": "KraneShares Trust - KraneShares Global Humanoid Robotics and Physical AI Index ETF",
-      "value": 575.11,
+      "value": 575.58,
       "quantity": 17,
       "cost_basis": 581,
-      "price": 33.83
+      "price": 33.8576
     },
     {
       "ticker": "SPCX",
       "name": "Space Exploration Technologies Corp. - Ordinary Shares - Class A",
-      "value": 154.93,
+      "value": 154.91,
       "quantity": 1,
       "cost_basis": 140.55,
-      "price": 154.93
+      "price": 154.91
     }
   ]
 }
