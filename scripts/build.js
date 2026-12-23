@@ -25,6 +25,17 @@ const prettyDate = (iso) => {
   const [y, m, d] = iso.split('-').map(Number);
   return `${MONTHS[m - 1]} ${d}, ${y}`;
 };
+
+// The snapshot line: when the last run got fresh data from Plaid, in Chicago
+// time (the build runs in UTC on GitHub) — the same format as the net-worth
+// site. Data from before updated_at existed has only a date.
+const snapshotWhen = latest?.updated_at
+  ? new Intl.DateTimeFormat('en-US', {
+      timeZone: 'America/Chicago', month: 'short', day: 'numeric', year: 'numeric',
+      hour: 'numeric', minute: '2-digit', timeZoneName: 'short',
+    }).format(new Date(latest.updated_at))
+  : prettyDate(asOf);
+
 const monthYear = (iso) => {
   const [y, m] = iso.split('-').map(Number);
   return `${MONTHS[m - 1]} ${y}`;
@@ -324,7 +335,7 @@ const html = `<!DOCTYPE html>
   <div class="card hero-card">
     <div class="label">Current portfolio value</div>
     <div class="hero money">${money(total)}</div>
-    <div class="hero-sub">Portfolio snapshot · ${prettyDate(asOf)}</div>
+    <div class="hero-sub">Portfolio snapshot · ${snapshotWhen}</div>
     ${allocBar}
   </div>
 
