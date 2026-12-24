@@ -232,23 +232,24 @@ try {
 
 const histPath = join(root, 'data', 'history.json');
 const history = JSON.parse(readFileSync(histPath, 'utf8'));
-// Overwrite today's point rather than keeping only the first reading, so the
-// day ends holding its latest value. This also keeps the chart's end label in
-// step with the headline total: the page draws that label from the last
-// history point but takes the headline from latest.json, and with several runs
-// a day those two would otherwise disagree until midnight.
-const existing = history.findIndex((p) => p.date === today);
-if (existing === -1) {
-  history.push({ date: today, value: total });
-  history.sort((a, b) => (a.date < b.date ? -1 : 1));
-  console.log(`Added today's point (${today}): $${total.toLocaleString('en-US')}`);
-} else if (history[existing].value !== total) {
-  const was = history[existing].value;
-  history[existing].value = total;
-  console.log(
-    `Updated today's point (${today}): $${was.toLocaleString('en-US')} → $${total.toLocaleString('en-US')}`
-  );
-} else {
-  console.log(`Today's point (${today}) is unchanged at $${total.toLocaleString('en-US')}.`);
-}
+// One point per month, like the net-worth site. The current month's point is
+
+// overwritten on every run, so it tracks the headline total until the month
+
+// ends, and the last run of the month is what stays as that month's value.
+
+// This also keeps the chart's end label in step with the headline total.
+
+const point = { date: today, value: total };
+
+const existing = history.findIndex((p) => p.date.slice(0, 7) === today.slice(0, 7));
+
+if (existing === -1) history.push(point);
+
+else history[existing] = point;
+
+history.sort((a, b) => (a.date < b.date ? -1 : 1));
+
 writeFileSync(histPath, JSON.stringify(history));
+
+console.log(`History point ${today}: $${total.toLocaleString('en-US')}.`);
