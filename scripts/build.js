@@ -172,11 +172,24 @@ if (netDeposits != null) {
 const GOLD_SHADES = ['var(--gold-1)','var(--gold-2)','var(--gold-3)','var(--gold-4)','var(--gold-5)','var(--gold-6)'];
 let allocBar = '';
 let rows = '';
+
+// Rows sorted by gain, best first, like the net-worth site. Rows with no
+
+// gain (cash, or a cost Plaid did not report) go last, largest first. The
+
+// allocation bar keeps its largest-first order.
+
+const byGain = [...positions]
+
+  .map((p) => ({ ...p, gain: p.cost_basis > 0 ? (p.value / p.cost_basis - 1) * 100 : null }))
+
+  .sort((a, b) => (a.gain == null) - (b.gain == null) || (b.gain ?? 0) - (a.gain ?? 0) || b.value - a.value);
+
 if (positions.length) {
   allocBar = `<div style="display:flex;height:8px;border-radius:99px;overflow:hidden;margin-top:14px">` +
     positions.map((p, i) => `<div style="width:${(p.value / total * 100).toFixed(2)}%;background:${GOLD_SHADES[i % GOLD_SHADES.length]}"></div>`).join('') +
     `</div>`;
-  rows = positions.map((p) => {
+  rows = byGain.map((p) => {
     const pct = (p.value / total) * 100;
     // Plaid reports full legal names ("Vanguard World Fund - Vanguard
     // Information Technology ETF"). The issuing-entity prefix is noise and, in
