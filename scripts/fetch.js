@@ -166,6 +166,16 @@ try {
   //   moves between the account and its VMFXX settlement fund ("Sweep in" /
   //   "Sweep out"; checked against live data 2026-10-11), and zero-amount rows,
   //   which are position changes such as stock splits.
+
+// - Also excluded: payouts a holding makes, such as capital-gain
+
+//   distributions, which Plaid can file as deposits attached to that
+
+//   holding. Money from outside arrives as plain cash (CUR:USD "Funds
+
+//   Received"), never attached to a security, so a counted kind tied to a
+
+//   real security is gain, not net invested.
   const MONEY_KINDS = new Set([...CASH_IN, ...CASH_OUT].map((sub) => `cash/${sub}`));
   const classify = (tx) => {
     const kind = `${tx.type || ''}/${(tx.subtype || '').toLowerCase()}`;
@@ -173,13 +183,15 @@ try {
     const sec = txSecById[tx.security_id] || {};
     const moneyMarket = sec.ticker_symbol === 'VMFXX' || (sec.is_cash_equivalent && sec.type !== 'cash');
     if (/sweep/i.test(tx.name || '') || moneyMarket) return { counted: false, why: 'sweep' };
+
+    if (sec.type && sec.type !== 'cash' && !sec.is_cash_equivalent) return { counted: false, why: 'income' };
     if (!round2(tx.amount || 0)) return { counted: false, why: 'position' };
     return { counted: true, amount: round2(-tx.amount) };
   };
 
   dep.ledger = Array.isArray(dep.ledger) ? dep.ledger : [];
   const cutoff = dep.base_through || '0000-00-00';
-  const tally = { counted: 0, sweep: 0, position: 0, added: 0, removed: 0, changed: 0 };
+  const tally = { counted: 0, sweep: 0, income: 0, position: 0, added: 0, removed: 0, changed: 0 };
 
   // Every transaction Plaid still shows is re-judged on every run, so a
   // misclassified entry corrects itself; only entries that have aged out of
@@ -210,7 +222,7 @@ try {
   console.log(
     `Net deposits: base $${dep.base.toLocaleString('en-US')} + ledger $${ledgerSum.toLocaleString('en-US')}` +
       ` = $${round2(dep.base + ledgerSum).toLocaleString('en-US')}. Since ${cutoff}: ${tally.counted} money movements counted,` +
-      ` ${tally.sweep} sweeps and ${tally.position} position changes left out; ${tally.added} added, ${tally.removed} removed,` +
+      ` ${tally.sweep} sweeps, ${tally.income} holding payouts and ${tally.position} position changes left out; ${tally.added} added, ${tally.removed} removed,` +
       ` ${tally.changed} changed. Plaid history ${dates[0] || '-'} to ${dates[dates.length - 1] || '-'}.`
   );
 
