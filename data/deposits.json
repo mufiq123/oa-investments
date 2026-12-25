@@ -1,7 +1,85 @@
 {
-  "_comment": "Net deposits = base + the sum of every ledger entry. Plaid shows Vanguard transactions only from Aug 2026 onward, so 'base' is the fixed total deposited through 'base_through' (per Vanguard statements) and never changes. Every deposit or withdrawal after that is added to the ledger automatically by fetch.js, keyed by Plaid's transaction id; Vanguard's internal VMFXX settlement-fund sweeps are recognised and excluded. You should not need to edit this file.",
+  "_comment": "Net deposits = base + the sum of every ledger entry. Plaid shows Vanguard transactions only from Aug 2026 onward, so 'base' is the fixed total deposited through 'base_through' (per Vanguard statements) and never changes. Every deposit or withdrawal after that is added to the ledger automatically by fetch.js, keyed by Plaid's transaction id; Vanguard's internal VMFXX settlement-fund sweeps are recognised and excluded. 'base_entries' lists the dated deposits that make up 'base' (from Vanguard's transaction history); with the ledger it gives net invested on any past date, for the gains chart. You should not need to edit this file.",
   "base": 25910,
   "base_through": "2026-09-29",
+  "base_entries": [
+    {
+      "date": "2025-09-16",
+      "amount": 2000
+    },
+    {
+      "date": "2025-10-08",
+      "amount": 1700
+    },
+    {
+      "date": "2025-10-15",
+      "amount": 1300
+    },
+    {
+      "date": "2025-11-05",
+      "amount": 1500
+    },
+    {
+      "date": "2025-11-07",
+      "amount": 660
+    },
+    {
+      "date": "2025-11-13",
+      "amount": 250
+    },
+    {
+      "date": "2025-12-04",
+      "amount": 1750
+    },
+    {
+      "date": "2026-01-07",
+      "amount": 3500
+    },
+    {
+      "date": "2026-02-06",
+      "amount": 1500
+    },
+    {
+      "date": "2026-02-13",
+      "amount": 250
+    },
+    {
+      "date": "2026-03-04",
+      "amount": 1250
+    },
+    {
+      "date": "2026-03-06",
+      "amount": 500
+    },
+    {
+      "date": "2026-04-08",
+      "amount": 1750
+    },
+    {
+      "date": "2026-05-08",
+      "amount": 1750
+    },
+    {
+      "date": "2026-06-03",
+      "amount": 1750
+    },
+    {
+      "date": "2026-07-02",
+      "amount": 1000
+    },
+    {
+      "date": "2026-07-08",
+      "amount": 750
+    },
+    {
+      "date": "2026-08-06",
+      "amount": 1750
+    },
+    {
+      "date": "2026-09-04",
+      "amount": 1000
+    }
+  ],
   "note": "per Vanguard",
   "ledger": [
     {

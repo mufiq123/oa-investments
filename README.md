@@ -10,8 +10,10 @@ A one-page portfolio dashboard that rebuilds itself every morning and is hosted
   appends the new value to `data/history.json`, rebuilds the page, and publishes it.
 - Your Plaid credentials live in GitHub's secret storage. They are never in the
   page or the code.
-- The growth chart starts with 13 months of real history (Sep 2025 – Sep 2026,
-  from your Vanguard statements) and grows one point per day.
+- The Account Value chart starts with 13 months of real history (Sep 2025 – Sep
+  2026, from your Vanguard statements) and grows one point per month. The
+  two-arrow button switches it to **Gains**: the gain at each point as a percent
+  of the money invested by then.
 
 ## Setup (one time, ~20 minutes)
 
@@ -68,7 +70,7 @@ Add these four:
 
 - **Auto-refresh** — the page updates itself three times a day.
 - **Manual refresh** — Actions tab → Run workflow, any time.
-- **History** — the chart gains one point per day, holding that day's latest value.
+- **History** — the charts gain one point per month, holding that month's latest value.
 - **Appearance** — the page follows your device's light/dark setting automatically.
 
 ### Net deposits: `data/deposits.json` (automatic)
@@ -80,6 +82,9 @@ out, so net deposits are tracked separately in `data/deposits.json`:
   Vanguard statements). Plaid only shows Vanguard transactions from Aug 2026
   onward, so this fixed historical figure covers what it cannot see. It never
   changes.
+- **`base_entries`** — the dated deposits that make up `base`, from Vanguard's
+  transaction history. They must add up to `base`; if they don't, the Gains
+  chart leaves out the months before `base_through`.
 - **`ledger`** — every deposit or withdrawal after that, added automatically
   on each run from Plaid's transactions. Vanguard's internal sweeps into and
   out of its VMFXX settlement fund ("Sweep in" / "Sweep out") are recognised
@@ -89,7 +94,8 @@ out, so net deposits are tracked separately in `data/deposits.json`:
   was counted.
 
 Net invested = base + ledger. **Total gains** and **Return** are derived from
-it against the current value. You should not need to edit this file.
+it against the current value. The **Gains** chart does the same sum for each past
+month, using the deposits dated up to it, so new months need no upkeep. You should not need to edit this file.
 
 ## Honest limits
 
