@@ -50,7 +50,7 @@ const tickLabel = (iso) => {
 // point's label, `axisFmt` a gridline's; gridVals runs from the bottom of the
 // plot to the top and must include 0, which the fill is drawn from.
 // Colors are CSS custom properties, so the chart follows the active theme.
-function chartSVG(points, { name, label, fmt, axisFmt, gridVals, endDx = -12 }) {
+function chartSVG(points, { name, label, fmt, axisFmt, gridVals, endDx = -12, signed = false }) {
   const W = 680, H = 400, PL = 56, PR = 20, PT = 30, PB = 42;
   // The viewBox starts above y=0 purely to give the scrubber's value label
   // somewhere to sit when the point being read is at the top of the plot.
@@ -83,6 +83,18 @@ function chartSVG(points, { name, label, fmt, axisFmt, gridVals, endDx = -12 }) 
       <text x="${X(tt).toFixed(1)}" y="${H - 12}" text-anchor="${anchor}" font-size="13" fill="var(--ink-muted)">${tickLabel(iso)}</text>`;
   }).join('');
 
+  // The fill fades from 25% at the top to 2% at the bottom. A signed chart is
+  // green above zero and red below it, switching exactly on the zero line; the
+  // red deepens again towards the lowest point, so a loss is easy to see.
+  const stop = (at, color, opacity) =>
+    `<stop offset="${(at * 100).toFixed(2)}%" stop-color="var(${color})" stop-opacity="${opacity.toFixed(3)}"/>`;
+  const hi = Math.max(0, ...points.map((p) => p.value)), lo = Math.min(0, ...points.map((p) => p.value));
+  const zero = hi / (hi - lo || 1); // how far down the fill the zero line is
+  const atZero = 0.25 - 0.23 * zero;
+  const stops = (signed
+    ? [stop(0, '--gain', 0.25), stop(zero, '--gain', atZero), ...(lo < 0 ? [stop(zero, '--loss', atZero), stop(1, '--loss', 0.25)] : [])]
+    : [stop(0, '--gold', 0.25), stop(1, '--gold', 0.02)]).join('');
+
   const last = points[n - 1];
   const lx = X(t(last.date)), ly = Y(last.value);
 
@@ -102,8 +114,7 @@ function chartSVG(points, { name, label, fmt, axisFmt, gridVals, endDx = -12 }) 
        data-points='${JSON.stringify(scrubData)}' data-w="${W}" data-pl="${PL}" data-pr="${PR}" data-top="${VT + 14}">
     <defs>
       <linearGradient id="fill-${name}" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0%" stop-color="var(--gold)" stop-opacity="0.25"/>
-        <stop offset="100%" stop-color="var(--gold)" stop-opacity="0.02"/>
+        ${stops}
       </linearGradient>
     </defs>
     ${grid}
@@ -214,6 +225,7 @@ const valueChart = chartSVG(history, {
 const gainsChart = gainsHistory.length < 2 ? '' : chartSVG(gainsHistory, {
   name: 'gains', label: 'Gains over time, as a percent of money invested',
   fmt: (v) => pctText(v), axisFmt: (v) => pctText(v, 0),
+  signed: true,
   endDx: 16, // short label: sits over the last point, clear of a falling line
   gridVals: percentGrid(gainsHistory.map((p) => p.value)),
 });
