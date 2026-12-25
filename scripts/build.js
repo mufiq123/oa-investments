@@ -261,7 +261,11 @@ if (positions.length) {
     // on spaced " - " leaves hyphenated words like "Exchange-Traded" alone.
     const cut = p.name.indexOf(' - ');
     const name = (cut === -1 ? '' : p.name.slice(cut + 3).trim()) || p.name;
-    const priceLine = p.price != null ? money(p.price) : '';
+    // What the shares now held cost on average. Left out when Plaid has no cost
+    // (cash), like the gain below.
+    const avgLine = p.cost_basis > 0 && p.quantity > 0
+      ? `<div class="money avg">Average Purchase Price: ${money(p.cost_basis / p.quantity)}</div>`
+      : '';
     const sharesLine = p.quantity != null ? `${Number(p.quantity).toFixed(2)} shares` : 'ETF';
     // All-time gain on the shares held, against Plaid's cost basis. Blank
     // when there is no basis (cash) rather than a made-up figure.
@@ -273,7 +277,7 @@ if (positions.length) {
       <div style="width:46px;height:46px;border-radius:12px;background:var(--chip-bg);color:var(--chip-ink);font-weight:800;font-size:12px;display:flex;align-items:center;justify-content:center;flex:none">${p.ticker.slice(0, 5)}</div>
       <div style="flex:1;min-width:0">
         <div style="font-weight:700;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${name}</div>
-        <div class="money" style="color:var(--ink-muted);font-size:12.5px;margin-top:2px">${priceLine}</div>
+        ${avgLine}
         <div class="money" style="color:var(--ink-muted);font-size:12.5px;margin-top:2px">${sharesLine}</div>
       </div>
       <div style="display:flex;flex-direction:column;justify-content:space-between;align-items:flex-end;align-self:stretch;flex:none">
@@ -385,6 +389,11 @@ const html = `<!DOCTYPE html>
   .sect h2 { font-size: 19px; font-weight: 800; }
   .flip { align-self: center; display: flex; align-items: center; justify-content: center; width: 38px; height: 38px; margin: -8px 0 -4px; border-radius: 99px; border: 1px solid var(--rule-strong); background: var(--surface); color: var(--gold); cursor: pointer; -webkit-tap-highlight-color: transparent; }
   .sect span { color: var(--ink-muted); font-size: 12.5px; }
+  /* On a phone this line is wider than its column; it runs on into the empty
+     space left of the gain, and only wraps on the narrowest screens. */
+  .avg { color: var(--ink-muted); font-size: 12.5px; margin-top: 2px; white-space: nowrap; }
+  @media (max-width: 380px) { .avg { font-size: 11.5px; } }
+  @media (max-width: 349px) { .avg { white-space: normal; } }
   .fine { color: var(--ink-muted); font-size: 11.5px; text-align: center; margin-top: 18px; line-height: 1.6; }
   /* blur scales with font size so a 12px share count is hidden as well as the 44px total */
   .chart { touch-action: pan-y; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; cursor: crosshair; }
