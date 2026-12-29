@@ -1,95 +1,95 @@
 {
-  "date": "2026-12-28",
-  "updated_at": "2026-12-29T03:30:31.133Z",
-  "total": 33235.06,
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T21:47:49.623Z",
+  "total": 33066.57,
   "positions": [
     {
       "ticker": "VGT",
       "name": "Vanguard World Fund - Vanguard Information Technology ETF",
-      "value": 17696.3,
+      "value": 17603.52,
       "quantity": 162.7695,
       "cost_basis": 15417.88,
-      "price": 108.72
+      "price": 108.15
     },
     {
       "ticker": "VOO",
       "name": "Vanguard Index Funds - Vanguard S&P 500 ETF",
-      "value": 6417.61,
+      "value": 6395.41,
       "quantity": 9.4485,
       "cost_basis": 6001.15,
-      "price": 679.22
+      "price": 676.87
     },
     {
       "ticker": "VHT",
       "name": "Vanguard World Fund - Vanguard Health Care ETF",
-      "value": 2091.88,
+      "value": 2094.36,
       "quantity": 6.2175,
       "cost_basis": 1977.6,
-      "price": 336.45
+      "price": 336.85
     },
     {
       "ticker": "ARKK",
       "name": "ARK ETF Trust - ARK Innovation ETF",
-      "value": 1520.2,
+      "value": 1511.2,
       "quantity": 20,
       "cost_basis": 1549.1,
-      "price": 76.01
+      "price": 75.56
     },
     {
       "ticker": "BRK.B",
       "name": "Berkshire Hathaway Inc. - Ordinary Shares - Class B",
-      "value": 1178.38,
+      "value": 1181.76,
       "quantity": 2,
       "cost_basis": 1138.82,
-      "price": 589.19
-    },
-    {
-      "ticker": "VMFXX",
-      "name": "Vanguard Money Market Reserves - Federal Money Market Fd USD MNT",
-      "value": 1038.92,
-      "quantity": 1038.92,
-      "cost_basis": null,
-      "price": 1
+      "price": 590.88
     },
     {
       "ticker": "ARKG",
       "name": "ARK ETF Trust - ARK Genomic Revolution ETF",
-      "value": 1037.99,
+      "value": 1041.21,
       "quantity": 23,
       "cost_basis": 1082.16,
-      "price": 45.13
+      "price": 45.27
+    },
+    {
+      "ticker": "VMFXX",
+      "name": "Vanguard Money Market Reserves - Federal Money Market Fd USD MNT",
+      "value": 1040.52,
+      "quantity": 1040.52,
+      "cost_basis": null,
+      "price": 1
     },
     {
       "ticker": "ANT",
       "name": "Anthropic PBC - Ordinary Shares - Class A",
-      "value": 770.8,
+      "value": 751.7,
       "quantity": 5,
       "cost_basis": 722,
-      "price": 154.16
+      "price": 150.34
     },
     {
       "ticker": "MU",
       "name": "Micron Technology Inc.",
-      "value": 746.26,
+      "value": 712.35,
       "quantity": 1,
       "cost_basis": 795.64,
-      "price": 746.26
+      "price": 712.35
     },
     {
       "ticker": "KOID",
       "name": "KraneShares Trust - KraneShares Global Humanoid Robotics and Physical AI Index ETF",
-      "value": 582.25,
+      "value": 580.04,
       "quantity": 17,
       "cost_basis": 581,
-      "price": 34.25
+      "price": 34.12
     },
     {
       "ticker": "SPCX",
       "name": "Space Exploration Technologies Corp. - Ordinary Shares - Class A",
-      "value": 154.47,
+      "value": 154.5,
       "quantity": 1,
       "cost_basis": 140.55,
-      "price": 154.47
+      "price": 154.5
     }
   ]
 }
