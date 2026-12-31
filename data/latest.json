@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
-  "updated_at": "2026-12-31T21:18:07.857Z",
-  "total": 32458.75,
+  "updated_at": "2026-12-31T23:22:15.885Z",
+  "total": 32459.31,
   "positions": [
     {
       "ticker": "VGT",
@@ -38,10 +38,10 @@
     {
       "ticker": "BRK.B",
       "name": "Berkshire Hathaway Inc. - Ordinary Shares - Class B",
-      "value": 1173.46,
+      "value": 1174.02,
       "quantity": 2,
       "cost_basis": 1138.82,
-      "price": 586.73
+      "price": 587.01
     },
     {
       "ticker": "VMFXX",
