@@ -1,47 +1,47 @@
 {
-  "date": "2026-12-30",
-  "updated_at": "2026-12-31T01:32:14.115Z",
-  "total": 32846.44,
+  "date": "2026-12-31",
+  "updated_at": "2026-12-31T21:18:07.857Z",
+  "total": 32458.75,
   "positions": [
     {
       "ticker": "VGT",
       "name": "Vanguard World Fund - Vanguard Information Technology ETF",
-      "value": 17497.72,
+      "value": 17264.96,
       "quantity": 162.7695,
       "cost_basis": 15417.88,
-      "price": 107.5
+      "price": 106.07
     },
     {
       "ticker": "VOO",
       "name": "Vanguard Index Funds - Vanguard S&P 500 ETF",
-      "value": 6338.62,
+      "value": 6283.35,
       "quantity": 9.4485,
       "cost_basis": 6001.15,
-      "price": 670.86
+      "price": 665.01
     },
     {
       "ticker": "VHT",
       "name": "Vanguard World Fund - Vanguard Health Care ETF",
-      "value": 2081.06,
+      "value": 2070.12,
       "quantity": 6.2175,
       "cost_basis": 1977.6,
-      "price": 334.71
+      "price": 332.95
     },
     {
       "ticker": "ARKK",
       "name": "ARK ETF Trust - ARK Innovation ETF",
-      "value": 1493.4,
+      "value": 1481.4,
       "quantity": 20,
       "cost_basis": 1549.1,
-      "price": 74.67
+      "price": 74.07
     },
     {
       "ticker": "BRK.B",
       "name": "Berkshire Hathaway Inc. - Ordinary Shares - Class B",
-      "value": 1182.72,
+      "value": 1173.46,
       "quantity": 2,
       "cost_basis": 1138.82,
-      "price": 591.36
+      "price": 586.73
     },
     {
       "ticker": "VMFXX",
@@ -54,42 +54,42 @@
     {
       "ticker": "ARKG",
       "name": "ARK ETF Trust - ARK Genomic Revolution ETF",
-      "value": 1026.49,
+      "value": 1015.57,
       "quantity": 23,
       "cost_basis": 1082.16,
-      "price": 44.63
+      "price": 44.155
     },
     {
       "ticker": "ANT",
       "name": "Anthropic PBC - Ordinary Shares - Class A",
-      "value": 766.85,
+      "value": 723.5,
       "quantity": 5,
       "cost_basis": 722,
-      "price": 153.37
+      "price": 144.7
     },
     {
       "ticker": "MU",
       "name": "Micron Technology Inc.",
-      "value": 698.22,
+      "value": 680.03,
       "quantity": 1,
       "cost_basis": 795.64,
-      "price": 698.22
+      "price": 680.03
     },
     {
       "ticker": "KOID",
       "name": "KraneShares Trust - KraneShares Global Humanoid Robotics and Physical AI Index ETF",
-      "value": 569.84,
+      "value": 573.5,
       "quantity": 17,
       "cost_basis": 581,
-      "price": 33.52
+      "price": 33.735
     },
     {
       "ticker": "SPCX",
       "name": "Space Exploration Technologies Corp. - Ordinary Shares - Class A",
-      "value": 151,
+      "value": 152.34,
       "quantity": 1,
       "cost_basis": 140.55,
-      "price": 151
+      "price": 152.34
     }
   ]
 }
